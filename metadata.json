@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Merah Putih Kepandean",
+  "description": "Microsite Resmi Koperasi Merah Putih Kelurahan Kepandean - Mengembangkan Ekonomi Masyarakat Mandiri & Sejahtera",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
